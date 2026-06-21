@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Ananya S.",
+    "image": "/images/hero/hero1.png",
+    "text": "The fabric quality is unmatched! I ordered a kurta set and it fits perfectly. Will definitely be ordering more.",
+    "rating": 5,
+    "verified": true
+  },
+  {
+    "name": "Meera J.",
+    "image": "/images/hero/hero2.png",
+    "text": "Absolutely gorgeous designs. The embroidery details are stunning and the fit is true to size.",
+    "rating": 5,
+    "verified": true
+  },
+  {
+    "name": "Priya P.",
+    "image": "/images/hero/hero3.png",
+    "text": "Fast delivery and beautiful packaging. The dress looks even better in person!",
+    "rating": 5,
+    "verified": true
+  },
+  {
+    "name": "Sanya K.",
+    "image": "/images/hero/hero4.png",
+    "text": "Perfect for festive occasions. The colors are vibrant and the material is so comfortable.",
+    "rating": 5,
+    "verified": true
+  }
+]

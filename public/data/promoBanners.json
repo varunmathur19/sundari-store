@@ -1,0 +1,16 @@
+[
+  {
+    "title": "Limited Edition Holiday collection",
+    "subtitle": "READY TO TURN HEADS?",
+    "image": "/images/hero/hero4.png",
+    "link": "/products",
+    "align": "left"
+  },
+  {
+    "title": "New Season Arrivals",
+    "subtitle": "EMBRACE THE VIBE",
+    "image": "/images/hero/hero6.png",
+    "link": "/products",
+    "align": "right"
+  }
+]

@@ -1,0 +1,10 @@
+[
+  { "name": "Kurtis", "image": "/images/hero/hero1.png", "id": "Kurti" },
+  { "name": "Co-ord Sets", "image": "/images/hero/hero2.png", "id": "Co-ord Sets" },
+  { "name": "Kurta Sets", "image": "/images/hero/hero3.png", "id": "Kurta Sets" },
+  { "name": "Dresses", "image": "/images/hero/hero4.png", "id": "Dresses" },
+  { "name": "Skirts", "image": "/images/hero/hero5.png", "id": "Skirts" },
+  { "name": "Tops", "image": "/images/hero/hero6.png", "id": "Tops" },
+  { "name": "Night Suits", "image": "/images/hero/hero7.png", "id": "Night Suits" },
+  { "name": "Sarees", "image": "/images/hero/hero1.png", "id": "Sarees" }
+]
